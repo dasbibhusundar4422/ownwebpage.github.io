@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/ca9b83556d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Skills</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                </ul>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>All Rounder</p>
+                <h1>Hi, I'm <span>Bibhusundar</span><br>from Odisha</h1>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/20250726_120942.jpg">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About me!!</h1>
+                    <p>Hi, I'm Bibhu! I'm currently pursuing my B.Tech and I love exploring the world of
+                        technology. Over the past few years, I've developed skills in programming, web development, and
+                        digital marketing, which allow me to mix technical knowledge with creativity. I enjoy
+                        experimenting with new ideas, building useful projects, and finding simple solutions to complex
+                        problems. Apart from academics, I like staying curious, learning new things every day, and
+                        sharing knowledge with others. My goal to grow not just as an engineer but also as a person who
+                        can make a positive impact through technology</p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing web/App interfaces</li>
+                            <li><span>All language Expert</span><br>C, C++, Java, Python</li>
+                            <li><span>Digital Marketing</span><br>Knowledge of SEO, Social Marketing</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>2025</span><br>Team Lead for Hackethon at GITA</li>
+                            <li><span>2023</span><br>Backend developer for Hackethon at DAV Pokhariput</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>2024-current</span><br>Pursuing B.Tech at GITA Autonomous College</li>
+                            <li><span>2022-2024</span><br>+2 from DAV Pokhariput</li>
+                            <li><span>2010-2022</span><br>Nursury and Matricullation from Adani DAV</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Skills</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Web Development</h2>
+                    <p>Experience in building responsive and user-friendly websites using HTML, CSS, JavaScript, and
+                        modern frameworks. Capable of developing both front-end and back-end features for complete web
+                        solutions.</p>
+                    <a href="https://www.google.com/search?q=web+development&sca_esv=72c81ee87f92bcb2&sxsrf=AE3TifN9qN5DfXvNs1QM5UYuk_XjBUfHBA%3A1759298712740&ei=mMTcaIn4LJvE4-EPkZ3PuQM&ved=0ahUKEwiJpM62qoKQAxUb4jgGHZHOMzcQ4dUDCBA&uact=5&oq=web+development&gs_lp=Egxnd3Mtd2l6LXNlcnAiD3dlYiBkZXZlbG9wbWVudDIOEAAYgAQYkQIYsQMYigUyCxAAGIAEGJECGIoFMgoQABiABBhDGIoFMgsQABiABBiRAhiKBTIKEAAYgAQYQxiKBTILEAAYgAQYkQIYigUyCBAAGIAEGLEDMgoQABiABBgUGIcCMgUQABiABDIFEAAYgARItiJQAFjnGnAAeAGQAQCYAbMDoAGLG6oBCjAuMi4xMi4wLjG4AQPIAQD4AQGYAg-gAoEcwgIKECMYgAQYJxiKBcICEBAuGIAEGNEDGMcBGCcYigXCAg4QLhiABBixAxiDARiKBcICDRAAGIAEGLEDGEMYigWYAwCSBwowLjEuMTMuMC4xoAe3ZbIHCjAuMS4xMy4wLjG4B4EcwgcGMi0xMy4yyAdY&sclient=gws-wiz-serp"
+                        target="_blank">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-python"></i>
+                    <h2>All Language Expert</h2>
+                    <p>Comfortable with multiple programming languages such as C, C++, Java, and Python, along with the
+                        ability to quickly adapt to new languages. Skilled in writing clean, efficient, and optimized
+                        code</p>
+                    <a href="https://www.google.com/search?q=all+programming+language+expert&sca_esv=72c81ee87f92bcb2&sxsrf=AE3TifNQfQdgbuHTVKyIMs7YLlPVathE3g%3A1759298620507&ei=PMTcaJvFHq-XseMP4p6E2A0&ved=0ahUKEwib09CKqoKQAxWvS2wGHWIPAdsQ4dUDCBA&uact=5&oq=all+programming+language+expert&gs_lp=Egxnd3Mtd2l6LXNlcnAiH2FsbCBwcm9ncmFtbWluZyBsYW5ndWFnZSBleHBlcnQyBRAAGO8FMggQABiABBiiBDIIEAAYgAQYogQyCBAAGIAEGKIESNWkA1CyA1inkQNwFXgBkAEEmAGNBKAB2GiqAQ0wLjEyLjQ0LjEuMS4xuAEDyAEA-AEBmAJKoALdYagCFMICChAAGLADGNYEGEfCAg0QABiwAxjWBBhHGMkDwgIOEAAYgAQYsAMYkgMYigXCAg0QABiABBiwAxhDGIoFwgIKECMYgAQYJxiKBcICDRAAGIAEGLEDGEMYigXCAgoQABiABBhDGIoFwgIQEAAYgAQYsQMYQxjJAxiKBcICBRAAGIAEwgITEAAYgAQYQxi0AhiKBRjqAtgBAcICEBAAGAMYtAIY6gIYjwHYAQLCAhAQLhgDGLQCGOoCGI8B2AECwgIEECMYJ8ICEBAjGPAFGIAEGCcYyQIYigXCAhYQLhiABBixAxjRAxhDGIMBGMcBGIoFwgIIEAAYgAQYsQPCAgsQABiABBixAxiDAcICDhAAGIAEGLEDGIMBGIoFwgITEC4YgAQYsQMY0QMYQxjHARiKBcICEBAuGIAEGNEDGEMYxwEYigXCAg0QLhiABBixAxhDGIoFwgILEC4YgAQYsQMYgwHCAggQLhiABBixA8ICEhAuGIAEGNEDGEMYxwEYigUYCsICDRAAGIAEGLEDGBQYhwLCAgoQABiABBgUGIcCwgIKEAAYgAQYsQMYDcICBxAAGIAEGA3CAgYQABgWGB7CAggQABiiBBiJBcICBRAhGJ8FwgIHECEYoAEYCsICCxAAGIAEGIYDGIoFwgIIEAAYCBgNGB7CAgYQABgNGB7CAgQQIRgKwgIGECEYFRgNwgIEECEYFcICChAhGKABGMMEGAqYAwbxBSTPo5OF1SoviAYBkAYKugYECAEYB7oGBggCEAEYCpIHCzIxLjcuNDMuMS4yoAfmxQKyBwowLjcuNDMuMS4yuAeNYcIHBzMuNDMuMjjIB84B&sclient=gws-wiz-serp"
+                        target="_blank">Learn More</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-chart-simple"></i>
+                    <h2>Digital Marketing</h2>
+                    <p>Knowledge of SEO, social media marketing, and content strategies. Experienced in promoting
+                        projects, managing online presence, and reaching wider audiences through digital platforms.</p>
+                    <a href="https://www.google.com/search?q=digital+marketing&oq=digita&gs_lcrp=EgZjaHJvbWUqEwgAEAAYkQIYsQMYyQMYgAQYigUyEwgAEAAYkQIYsQMYyQMYgAQYigUyDQgBEAAYkQIYgAQYigUyDAgCEAAYQxiABBiKBTIMCAMQABhDGIAEGIoFMgwIBBAAGEMYgAQYigUyBggFEEUYOTINCAYQABiSAxiABBiKBTIMCAcQABhDGIAEGIoFMg8ICBAAGEMYsQMYgAQYigUyEwgJEC4YgwEYxwEYsQMY0QMYgATSAQoxMTE5MGowajE1qAIIsAIB8QU1NePql_B5KA&sourceid=chrome&ie=UTF-8"
+                        target="_blank">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/calculatorui.png">
+                    <div class="layer">
+                        <h3>calculator UI</h3>
+                        <p>The UI is very simple and you may visit for the codes</p>
+                        <a href="images/HTML CODE.pdf" download target="_blank"><i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work2 (1).jpg">
+                    <div class="layer">
+                        <h3>Music Player App</h3>
+                        <p>Simple Music player App which helps to listen songs from device</p>
+                        <a href="https://play.google.com/store/apps/details?id=id.kert.mplayer" target="_blank"><i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work3.jpg">
+                    <div class="layer">
+                        <h3>All in one AI app</h3>
+                        <p>This app connects and gives all AI access to the user at one place</p>
+                        <a href="https://play.google.com/store/apps/details?id=com.shlok.allinoneai" target="_blank"><i
+                                class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See More</a>
+        </div>
+    </div>
+
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-regular fa-envelope"></i>dasbibhusundar4422@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>7008828833</p>
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1SHjRHQjUU/" target="_blank"><i
+                                class="fa-brands fa-facebook"></i></a>
+                        <a href="https://x.com/bibhusundar_das" target="_blank"><i
+                                class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://www.instagram.com/bibhu_sundardas07?igsh=MW92a3phOXBsOWpvcg=="
+                            target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/bibhusundar-das-bba726274?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                            target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <a href="images/Copy of White Simple Student CV Resume_20250811_195414_0000.pdf" download
+                        class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form name="submit-to-google-sheet">
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">Submit</button>
+                    </form>
+                    <span id="msg"></span>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>Copyright &copy; Bibhu, Made by Own</p>
+        </div>
+    </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemeu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemeu.style.right = "0";
+        }
+
+        function closemenu() {
+            sidemeu.style.right = "-200px";
+        }
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxNo_M8Y8dH2xA1kkETv68HhcFUsh_KC_esxWaE51qZ0zhu6cE_4FYB-6JF37RXwiB8GA/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = getElementById("msg")
+        form.addEventListener('submit', e => {
+            e.preventDefault()
+            fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+                .then(response => {
+                    msg.innerHTML = "Message Sent Successfully"
+                    setTimeout(function () {
+                        msg.innerHTML = ""
+                    }, 5000)
+                    form.reset()
+                })
+                .catch(error => console.error('Error!', error.message))
+        })
+    </script>
+</body>
+
+</html>
